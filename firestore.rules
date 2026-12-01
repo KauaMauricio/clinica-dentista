@@ -1,0 +1,9 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // As reservas são manipuladas exclusivamente pelo backend com Admin SDK.
+    match /slotLocks/{slotId} {
+      allow read, write: if false;
+    }
+  }
+}
