@@ -1,0 +1,14 @@
+{
+  "name": "clinica-dentista-functions",
+  "private": true,
+  "main": "index.js",
+  "engines": { "node": "22" },
+  "scripts": { "serve": "firebase emulators:start --only functions,firestore", "deploy": "firebase deploy --only functions,firestore:rules" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "firebase-admin": "^13.0.2",
+    "firebase-functions": "^6.3.2",
+    "googleapis": "^144.0.0",
+    "luxon": "^3.5.0"
+  }
+}
